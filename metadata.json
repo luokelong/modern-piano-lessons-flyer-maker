@@ -1,0 +1,8 @@
+{
+  "name": "Modern Piano Lessons Flyer Maker",
+  "description": "Customize headlines, piano art, lesson details, tabs & themes to create crisp US Letter and A4 vector piano lessons flyers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
